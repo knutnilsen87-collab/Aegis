@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.env
+data/runs/*
+data/tasks/*
+data/artifacts/*
+!data/runs/.gitkeep
+!data/tasks/.gitkeep
+!data/artifacts/.gitkeep

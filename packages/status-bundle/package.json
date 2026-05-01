@@ -1,0 +1,17 @@
+{
+  "name": "@aegis/status-bundle",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "echo lint-status-bundle",
+    "test": "echo test-status-bundle"
+  },
+  "dependencies": {
+    "@aegis/schemas": "workspace:*"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "policy_version": "0.1.0",
+  "sensitive_surfaces": {
+    "auth": "review_required",
+    "payment": "review_required",
+    "security": "review_required",
+    "migration": "blocked_without_manual_override"
+  }
+}

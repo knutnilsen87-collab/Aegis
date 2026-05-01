@@ -1,0 +1,25 @@
+{
+  "name": "@aegis/mission-interface",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json && vite build",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "echo lint-mission-interface",
+    "test": "echo test-mission-interface"
+  },
+  "dependencies": {
+    "@aegis/mission-schema": "workspace:*",
+    "@aegis/workspace-compiler": "workspace:*",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  }
+}

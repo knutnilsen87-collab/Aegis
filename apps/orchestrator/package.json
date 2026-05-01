@@ -1,0 +1,22 @@
+{
+  "name": "@aegis/orchestrator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "echo lint-orchestrator",
+    "test": "echo test-orchestrator"
+  },
+  "dependencies": {
+    "@aegis/aegiscode-domain": "workspace:*",
+    "@aegis/artifacts": "workspace:*",
+    "@aegis/file-store": "workspace:*",
+    "@aegis/replay": "workspace:*",
+    "@aegis/schemas": "workspace:*",
+    "@aegis/status-bundle": "workspace:*"
+  }
+}

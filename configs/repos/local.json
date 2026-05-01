@@ -1,0 +1,30 @@
+{
+  "repo_id": "local-repo",
+  "commands": {
+    "test": "pnpm test",
+    "typecheck": "pnpm typecheck",
+    "build": "pnpm build"
+  },
+  "approval": {
+    "require_reviewer_for": ["approve", "commit"],
+    "default_reviewer_role": "tech_lead",
+    "allowed_roles_for_approve": ["tech_lead", "platform_admin"],
+    "allowed_roles_for_commit": ["tech_lead", "platform_admin"]
+  },
+  "policy": {
+    "commit_requires_approval": true,
+    "commit_requires_successful_verify": true,
+    "verify_requires_commands": ["test", "typecheck"],
+    "sensitive_surfaces_require_review": true
+  },
+  "reviewers": {
+    "local-reviewer": "tech_lead",
+    "platform-reviewer": "platform_admin",
+    "qa-reviewer": "qa"
+  },
+  "ci": {
+    "provider": "local-ci",
+    "pipeline_name": "aegis-local-validation",
+    "required_checks": ["test", "typecheck"]
+  }
+}

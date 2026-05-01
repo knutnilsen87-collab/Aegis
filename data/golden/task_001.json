@@ -1,0 +1,8 @@
+{
+  "task_id": "GOLDEN-001",
+  "domain": "aegiscode",
+  "task_type": "bugfix",
+  "repo_id": "fixture",
+  "goal": "fix failing unit test",
+  "constraints": ["minimal patch"]
+}
